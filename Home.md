@@ -1,6 +1,7 @@
 Welcome to the catapult-server wiki!
 
 `state`
+![state in trajectory](https://lh3.googleusercontent.com/proxy/tsZazqSXOoaarAxeUxVNX3cPkpqLb8uX60IBcmIW0v7Y7v8h_D4O13Nf_gVxEJDNurj5OnuOu6ZO7wqYziO1SBLjIJkEB-NWOtc)
 Information supporting the tokenomics model
 
 catapult can be doted the following compilation options:
