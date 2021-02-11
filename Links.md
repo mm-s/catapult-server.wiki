@@ -1,4 +1,4 @@
 
 
 
-[https://symbolnodes.org/nodes_testnet/ #testnet nodes]
+[[https://symbolnodes.org/nodes_testnet/ #testnet nodes]]
