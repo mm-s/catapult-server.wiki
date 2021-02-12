@@ -12,8 +12,8 @@ catapult can be doted the following compilation options:
 
 
 There exist two representations of the state vector.
-A-blockchain Blockchain encoded. The state vector can be encoded in for of a singly linked list of evidences/transactions or state deltas. 
-B-ram In-memory C++ Object.
+ * [[blockchain]]. The state vector can be encoded in for of a singly linked list of evidences/transactions or state deltas. 
+ * ram In-memory C++ Object.
 
 The class specifying the state of an Account is defined in [[src/catapult/state/AccountState.h]]
 
